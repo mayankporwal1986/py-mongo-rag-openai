@@ -1,0 +1,47 @@
+# Core FastAPI and async dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.19
+
+# OpenAI and Azure OpenAI
+openai==1.12.0
+
+# Database
+motor==3.3.2
+pymongo==4.6.3
+
+# Document processing
+python-docx==1.1.0
+PyPDF2==3.0.1
+python-magic==0.4.27
+
+# Machine Learning and Vector Operations
+scikit-learn==1.5.0
+numpy==1.25.2
+
+# Configuration and Environment
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# Logging and Monitoring
+loguru==0.7.2
+
+# Retry and Error Handling
+tenacity==8.2.3
+
+# Text Processing
+langchain-text-splitters==0.0.1
+
+# Validation and Security
+email-validator==2.1.0
+
+# HTTP and CORS
+httpx==0.25.2
+
+# Development and Testing (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==24.3.0
+flake8==6.1.0
+pdfplumber
